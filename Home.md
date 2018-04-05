@@ -1,6 +1,8 @@
 # Overview
-The project is a Spring-Maven-Webapp, designed to demonstrate various features of Spring Boot 2.0.0 and Spring 5. The tech-stack includes:
-* Spring Boot 2.0.0
+The project is a Spring-Maven-Webapp, designed to demonstrate various features of Spring Boot 2 and Spring 5, in the guise of a web application that manages recipes. 
+
+The tech-stack includes:
+* Spring Boot 2
 * Spring 5
 * Maven
 * JPA
