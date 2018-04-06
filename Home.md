@@ -16,3 +16,5 @@ The tech-stack includes:
 
 # How To Run
 As a maven project, you simply need to execute the maven goal spring-boot:run, then navigate to localhost:8080 in your web browser.
+
+If using an IDE, you may need to install the Project Lombok plugin. Find your setup guide [here](https://projectlombok.org/setup/overview).
