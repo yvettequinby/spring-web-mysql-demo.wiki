@@ -12,6 +12,7 @@ The tech-stack includes:
 * ThymeLeaf
 * H2 (embedded spring boot database)
 * Tomcat (embedded spring boot server)
+* Lombok
 
 # How To Run
 As a maven project, you simply need to execute the maven goal spring-boot:run, then navigate to localhost:8080 in your web browser.
