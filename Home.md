@@ -23,8 +23,7 @@ As a maven project, you simply need to execute the maven goal spring-boot:run, t
 If using an IDE, you may need to install the Project Lombok plugin. Find your setup guide [here](https://projectlombok.org/setup/overview).
 
 # TODO
-This project was coded as part of an [online course](https://www.udemy.com/spring-framework-5-beginner-to-guru) I took to refresh and get updated on the latest version of Spring and Hibernate. I largely followed along with the coding convention and structure used in the course, but there are some things I would otherwise - probably - do differently.
-For instance:
+This project was coded as part of an [online course](https://www.udemy.com/spring-framework-5-beginner-to-guru) I took to refresh and get updated on the latest version of Spring and Hibernate. I largely followed along with the coding convention and structure used in the course, to stay in sync as the course progressed. But there are some things I would otherwise probably have done differently. For instance:
 ### Command Objects
 The course directed that POJO objects be created and named "commands", inline with Spring MVC naming conventions and placed in the com.xxx.recipewebapp.command.* package. _I'd usually refer to them as DTOs and package them accordingly._
 ### Domain Objects
