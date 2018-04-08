@@ -21,3 +21,14 @@ The project's tech stack includes:
 As a maven project, you simply need to execute the maven goal spring-boot:run, then navigate to localhost:8080 in your web browser.
 
 If using an IDE, you may need to install the Project Lombok plugin. Find your setup guide [here](https://projectlombok.org/setup/overview).
+
+# TODO
+This project was coded as part of an [online course](https://www.udemy.com/spring-framework-5-beginner-to-guru) I took to refresh and get updated on the latest version of Spring and Hibernate. I largely followed along with the coding convention and structure used in the course, but there are some things I would otherwise - probably - do differently.
+For instance:
+### Command Objects
+The course directed that POJO objects be created and named "commands", inline with Spring MVC naming conventions and placed in the com.xxx.recipewebapp.command.* package. I'd usually refer to them as DTOs and package them accordingly.
+### Domain Objects
+The domain JPA entity objects are sometimes passed to the web MVC layer for viewing, whereas the command objects are used for CRUD operations. I'd usually avoid passing domain JPA entity objects above the service layer and would always convert them to DTOs when passing to the MVC layer.
+### Converters
+The project uses a number of hand-coded converters to convert command to domain objects (and vice versa). I would usually use Dozer (or a similar tool) for such conversions.
+
