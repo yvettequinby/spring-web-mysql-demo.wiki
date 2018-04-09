@@ -29,7 +29,7 @@ The course directed that POJO objects be created and named "commands", inline wi
 ### Domain Objects
 The domain JPA entity objects are sometimes passed to the web MVC layer for viewing, whereas the command objects are used for CRUD operations. _I'd usually avoid passing domain JPA entity objects above the service layer and would always convert them to DTOs when passing to the MVC layer._
 
-**UPDATE:** I refactored the service layer so that the domain objects are not passed to the web mvc layer.
+_**UPDATE:** I refactored the service layer so that domain objects are not passed to the web mvc layer._
 ### Converters
 The project uses a number of hand-coded converters to convert command objects to domain objects (and vice versa). _I would usually use Dozer (or a similar tool) for such conversions._
 
