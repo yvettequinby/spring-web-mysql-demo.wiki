@@ -34,4 +34,4 @@ _**UPDATE:** I refactored the service layer so that domain objects are not passe
 The project uses a number of hand-coded converters to convert command objects to domain objects (and vice versa). _I would usually use Dozer (or a similar tool) for such conversions._
 
 ### Bootstrap
-The project is using a pretty crummy bootstrap template, so the layout isn't very pretty. A beautiful UI isn't the focus of this project, so I haven't yet spent any time finding a nicer template and rewriting the HTML to use it.
+The project is using a pretty crummy bootstrap template, so the web UI layout isn't very pretty. A beautiful UI isn't the focus of this project, so I haven't yet spent any time finding a nicer template and rewriting the HTML to use it.
