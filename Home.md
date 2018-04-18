@@ -7,6 +7,7 @@ The project's tech stack includes:
 * Maven
 * JPA
 * Hibernate
+* Spring Data
 * Spring MVC
 * ThymeLeaf
 * H2 (embedded spring boot database)
