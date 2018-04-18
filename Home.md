@@ -26,7 +26,7 @@ If using an IDE, it is helpful to install plugins that support [Project Lombok](
 ### Database
 By default, the application will run with a H2 in memory database. Hibernate, also by default, is configured with ddl-auto:create-drop, so the schema will be generated automatically on start-up.
 
-The project is also configured to run with MySQL. You will find the scripts for creating the MySQL database in scr/main/scripts directory. To run the application with MySQL, you must run the spring-boot project with an active profile of "dev" or "prod". The database connection parameters are defined in src/main/resources/application-dev.yml and application-prod.yml. I run MySQL in a docker container, but if you are running a local installation, you may need to change the connection parameters to use "localhost".
+The project is also configured to run with MySQL. You will find the scripts for creating the MySQL database in scr/main/scripts directory. To run the application with MySQL, you must run the spring-boot project with an active profile of "dev" or "prod". The database connection parameters are defined in src/main/resources/application-dev.yml and application-prod.yml. I run MySQL in a docker container with IP 192.168.99.100, but if you are running a local installation, you may need to change the connection parameters to use "localhost".
 
 # TODO
 This project was coded as part of an [online course](https://www.udemy.com/spring-framework-5-beginner-to-guru) I took to refresh and get updated on the latest version of Spring and Hibernate. I largely followed along with the coding convention and structure used in the course, to stay in sync as the course progressed. But there are some things I would otherwise probably have done differently. For instance:
